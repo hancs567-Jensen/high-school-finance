@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第03章｜10,000元紅包大作戰</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#D97706;--light:#FEF3C7;--text:#1E293B;--text-muted:#64748B;--bg:#F8FAFC;--border:#E2E8F0;--radius:16px;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Nunito','Noto Sans TC',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;}
+.nav{background:white;border-bottom:2px solid var(--border);padding:14px 24px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;}
+.nav-logo{font-size:16px;font-weight:800;color:#2563EB;text-decoration:none;}
+.nav-back{font-size:14px;color:var(--text-muted);text-decoration:none;background:#F8FAFC;border:1.5px solid var(--border);border-radius:8px;padding:6px 14px;font-weight:600;}
+.nav-back:hover{background:var(--light);color:var(--primary);}
+.hero{background:linear-gradient(135deg,#D97706,#F59E0B);padding:48px 24px 56px;text-align:center;}
+.badge{display:inline-block;background:rgba(255,255,255,0.2);color:white;border:1.5px solid rgba(255,255,255,0.4);border-radius:999px;padding:6px 18px;font-size:13px;font-weight:700;margin-bottom:16px;}
+.hero-ch{font-size:14px;color:rgba(255,255,255,0.75);font-weight:700;margin-bottom:8px;letter-spacing:2px;}
+.hero-title{font-size:clamp(24px,5vw,40px);font-weight:900;color:white;line-height:1.2;margin-bottom:10px;}
+.hero-sub{font-size:16px;color:rgba(255,255,255,0.85);font-weight:600;}
+.content{max-width:760px;margin:0 auto;padding:32px 20px 60px;}
+.card{background:white;border-radius:var(--radius);border:1.5px solid var(--border);padding:26px 28px;margin-bottom:20px;}
+.sec-title{font-size:18px;font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+.highlight{background:var(--light);border-left:4px solid var(--primary);border-radius:0 8px 8px 0;padding:14px 18px;margin:14px 0;font-weight:700;font-size:15px;color:var(--primary);}
+.story{font-size:15px;line-height:1.9;color:#374151;}
+.story p{margin-bottom:12px;}
+.key-box{background:var(--light);border-radius:12px;padding:18px 22px;margin:14px 0;border:1.5px solid var(--primary);}
+.key-title{font-size:15px;font-weight:800;color:var(--primary);margin-bottom:8px;}
+.key-text{font-size:14px;line-height:1.7;color:#374151;}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:14px 0;}
+.mini-card{background:white;border-radius:12px;padding:16px;text-align:center;border:1.5px solid var(--border);}
+.mini-icon{font-size:26px;margin-bottom:6px;display:block;}
+.mini-title{font-size:13px;font-weight:800;margin-bottom:4px;}
+.mini-desc{font-size:12px;color:var(--text-muted);line-height:1.5;}
+.learn-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--border);align-items:flex-start;}
+.learn-item:last-child{border-bottom:none;}
+.learn-num{width:26px;height:26px;border-radius:50%;background:var(--primary);color:white;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;flex-shrink:0;}
+.learn-text{font-size:14px;line-height:1.7;}
+.learn-bold{font-weight:800;}
+.task-card{background:var(--light);border-radius:var(--radius);border:2px dashed var(--primary);padding:24px 26px;margin:20px 0;}
+.task-title{font-size:17px;font-weight:800;color:var(--primary);margin-bottom:12px;}
+.think-list{list-style:none;padding:0;}
+.think-list li{padding:9px 0 9px 28px;position:relative;font-size:14px;border-bottom:1px solid var(--border);}
+.think-list li:last-child{border-bottom:none;}
+.think-list li::before{content:'💭';position:absolute;left:0;}
+.next-card{background:var(--light);border-radius:var(--radius);border:1.5px solid var(--primary);padding:20px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;margin:20px 0;}
+.next-btn{background:var(--primary);color:white;border-radius:10px;padding:11px 20px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <a href="index.html" class="nav-logo">🔍 金融偵探課</a>
+  <a href="index.html" class="nav-back">← 回目錄</a>
+</nav>
+<div class="hero">
+  <div class="badge">💡 資產配置</div>
+  <div class="hero-ch">第03章</div>
+  <h1 class="hero-title">10,000元紅包大作戰</h1>
+  <p class="hero-sub">資產配置不是選最會賺，而是選最適合</p>
+</div>
+<div class="content">
+
+<div class="card">
+<div class="sec-title" style="color:#D97706;">📖 故事</div>
+<div class="story">
+<p>小晴收到一萬元紅包時，第一個念頭是一台筆電。她已經看了好幾個月，規格查了又查。問題只有一個：兩萬多元，是高中生需要認真面對的數字。</p>
+<p>林老師的十千元挑戰：可以存起來、買股票、買ETF、買債券、買書或課程，也可以留作預備金。重點不是選哪個最厲害，而是說清楚——你為什麼這樣安排？</p>
+</div>
+<div class="highlight">💡 林老師問：這筆錢什麼時候要用？</div>
+</div>
+
+<div class="card" style="border:1.5px solid #D97706;">
+<div class="sec-title" style="color:#D97706;">⏰ 三個時間盒子</div>
+<div class="grid3">
+<div class="mini-card" style="background:#FEE2E2;border-color:#EF4444;">
+<span class="mini-icon">🚨</span>
+<div class="mini-title" style="color:#991B1B;">三個月內</div>
+<div class="mini-desc" style="color:#7F1D1D;">保守，不能有太大波動</div>
+</div>
+<div class="mini-card" style="background:#FEF3C7;border-color:#F59E0B;">
+<span class="mini-icon">📅</span>
+<div class="mini-title" style="color:#78350F;">一年內</div>
+<div class="mini-desc" style="color:#78350F;">適中，控制下跌風險</div>
+</div>
+<div class="mini-card" style="background:#D1FAE5;border-color:#10B981;">
+<span class="mini-icon">🌱</span>
+<div class="mini-title" style="color:#065F46;">五年以上</div>
+<div class="mini-desc" style="color:#065F46;">可以追求長期成長</div>
+</div>
+</div>
+</div>
+
+<div class="card">
+<div class="sec-title">🚗 資產如同交通工具</div>
+<div class="story"><p>沒有一種工具永遠最好，只有它適不適合你的目的地、你有多少時間、你能不能接受路上的顛簸。去巷口買早餐，叫高鐵很荒謬；要從台北到高雄，走路也不實際。</p></div>
+<div class="grid3">
+<div class="mini-card"><span class="mini-icon">📈</span><div class="mini-title">股票</div><div class="mini-desc">高報酬潛力，也有高波動風險</div></div>
+<div class="mini-card"><span class="mini-icon">📊</span><div class="mini-title">ETF</div><div class="mini-desc">一籃子資產，分散單一公司風險</div></div>
+<div class="mini-card"><span class="mini-icon">📜</span><div class="mini-title">債券</div><div class="mini-desc">相對穩定，但有信用和利率風險</div></div>
+<div class="mini-card"><span class="mini-icon">🛡️</span><div class="mini-title">保險</div><div class="mini-desc">風險轉移，不是投資工具</div></div>
+<div class="mini-card"><span class="mini-icon">🥇</span><div class="mini-title">黃金</div><div class="mini-desc">情緒避風港，不付利息</div></div>
+<div class="mini-card"><span class="mini-icon">💻</span><div class="mini-title">虛擬貨幣</div><div class="mini-desc">波動極大，勿用生活費</div></div>
+</div>
+</div>
+
+<div class="card" style="border:1.5px solid #D97706;">
+<div class="sec-title" style="color:#D97706;">📝 這一章你學到了什麼</div>
+<div class="learn-item"><div class="learn-num">1</div><div class="learn-text"><span class="learn-bold">投資前最重要的問題：這筆錢什麼時候要用？</span>短期要用的錢，不適合放在高波動資產裡。</div></div>
+<div class="learn-item"><div class="learn-num">2</div><div class="learn-text"><span class="learn-bold">不同資產有不同性格。</span>股票、債券、ETF、保險、黃金、虛擬貨幣，各有優缺和適合場合。</div></div>
+<div class="learn-item"><div class="learn-num">3</div><div class="learn-text"><span class="learn-bold">資產配置讓每一筆錢站在最適合它的位置。</span>這是錢的任務、時間和風險三者對齊的問題。</div></div>
+</div>
+
+<div class="task-card">
+<div class="task-title">📋 任務卡：我的10,000元配置計畫</div>
+<p style="font-size:14px;color:#92400E;margin-bottom:10px;font-weight:600;">假設你有10,000元，根據自己的目標設計配置：</p>
+<div style="font-size:14px;line-height:2;">
+• 這筆錢用來：＿＿＿＿＿＿＿<br>
+• 預計使用時間：□ 3個月內　□ 1年內　□ 3年內　□ 5年以上<br>
+• 我最重視：□ 安全　□ 成長　□ 彈性　□ 學習<br>
+• 如果下跌20%，我的處理方式：＿＿＿＿＿＿
+</div>
+</div>
+
+<div class="card">
+<div class="sec-title">💭 思考題</div>
+<ul class="think-list">
+<li>小晴為什麼沒有把一萬元全部拿去投資？</li>
+<li>阿豪的配置報酬機會看起來高，最大問題在哪？</li>
+<li>短期要用的錢為什麼不適合放在高波動資產？</li>
+<li>ETF為什麼比單一股票更分散？它保證不會虧損嗎？</li>
+<li>如果你真的收到一萬元紅包，你會怎麼安排？</li>
+</ul>
+</div>
+
+<div class="next-card">
+  <div>
+    <div style="font-size:11px;font-weight:700;letter-spacing:1px;color:var(--primary);margin-bottom:4px;">下一章 →</div>
+    <div style="font-size:17px;font-weight:800;">飆股英雄的一天</div>
+  </div>
+  <a href="chapter04.html" class="next-btn">繼續 →</a>
+</div>
+</div>
+</body>
+</html>

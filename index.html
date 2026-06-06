@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>錢包失蹤事件：高中生的第一堂金融偵探課</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #2563EB;
+  --primary-light: #DBEAFE;
+  --accent: #F59E0B;
+  --accent-light: #FEF3C7;
+  --success: #10B981;
+  --danger: #EF4444;
+  --purple: #7C3AED;
+  --teal: #0D9488;
+  --text: #1E293B;
+  --text-muted: #64748B;
+  --bg: #F0F7FF;
+  --card-bg: #FFFFFF;
+  --border: #E2E8F0;
+  --radius: 18px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Nunito', 'Noto Sans TC', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #1E40AF 0%, #3B82F6 50%, #06B6D4 100%);
+  padding: 60px 24px 80px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+.hero-emoji { font-size: 64px; margin-bottom: 16px; display: block; }
+.hero-title {
+  font-size: clamp(28px, 6vw, 52px);
+  font-weight: 900;
+  color: white;
+  line-height: 1.2;
+  margin-bottom: 16px;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.15);
+}
+.hero-subtitle {
+  font-size: 18px;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 32px;
+  font-weight: 600;
+}
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 0;
+}
+.hero-tag {
+  background: rgba(255,255,255,0.18);
+  color: white;
+  border: 1.5px solid rgba(255,255,255,0.35);
+  border-radius: 999px;
+  padding: 6px 16px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Author section */
+.author-section {
+  max-width: 800px;
+  margin: -32px auto 0;
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
+}
+.author-card {
+  background: white;
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  padding: 28px 32px;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  box-shadow: 0 8px 32px rgba(37,99,235,0.1);
+}
+.author-avatar {
+  width: 70px; height: 70px;
+  background: linear-gradient(135deg, #2563EB, #06B6D4);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 30px;
+  flex-shrink: 0;
+}
+.author-badge {
+  display: inline-block;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+.author-name {
+  font-size: 22px;
+  font-weight: 900;
+  margin-bottom: 8px;
+}
+.author-bio {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* Book intro */
+.book-intro {
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 0 20px;
+}
+.intro-card {
+  background: linear-gradient(135deg, #FEF3C7, #FDE68A);
+  border-radius: var(--radius);
+  border: 2px solid #F59E0B;
+  padding: 28px 32px;
+}
+.intro-label {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #92400E;
+  margin-bottom: 10px;
+}
+.intro-title {
+  font-size: 20px;
+  font-weight: 900;
+  color: #78350F;
+  margin-bottom: 12px;
+}
+.intro-text {
+  font-size: 15px;
+  color: #92400E;
+  line-height: 1.8;
+}
+
+/* Characters strip */
+.chars-strip {
+  max-width: 800px;
+  margin: 0 auto 8px;
+  padding: 0 20px;
+}
+.chars-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.chars-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+}
+.char-card {
+  background: white;
+  border-radius: 14px;
+  border: 1.5px solid var(--border);
+  padding: 16px 14px;
+  text-align: center;
+}
+.char-emoji { font-size: 28px; margin-bottom: 6px; display: block; }
+.char-name { font-size: 16px; font-weight: 800; margin-bottom: 4px; }
+.char-trait { font-size: 12px; color: var(--text-muted); font-weight: 600; }
+
+/* Chapters grid */
+.chapters-section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px 60px;
+}
+.section-header {
+  font-size: 22px;
+  font-weight: 900;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.chapters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 16px;
+}
+.chapter-card {
+  background: white;
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  padding: 20px 22px;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  transition: all .22s;
+  position: relative;
+  overflow: hidden;
+}
+.chapter-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(37,99,235,0.12);
+  border-color: var(--primary);
+}
+.chapter-card::after {
+  content: '→';
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: var(--primary);
+  opacity: 0;
+  transition: opacity .2s, right .2s;
+}
+.chapter-card:hover::after { opacity: 1; right: 14px; }
+.chapter-num {
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px;
+  font-weight: 900;
+  flex-shrink: 0;
+}
+.chapter-info { flex: 1; min-width: 0; }
+.chapter-tag {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.chapter-name { font-size: 17px; font-weight: 800; margin-bottom: 4px; line-height: 1.3; }
+.chapter-sub { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 24px;
+  color: var(--text-muted);
+  font-size: 14px;
+  border-top: 1px solid var(--border);
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <span class="hero-emoji">🔍</span>
+  <h1 class="hero-title">錢包失蹤事件</h1>
+  <p class="hero-subtitle">高中生的第一堂金融偵探課</p>
+  <div class="hero-tags">
+    <span class="hero-tag">📊 理財基礎</span>
+    <span class="hero-tag">🛡️ 防詐識別</span>
+    <span class="hero-tag">📈 投資入門</span>
+    <span class="hero-tag">🏦 金融職涯</span>
+    <span class="hero-tag">🤖 科技金融</span>
+  </div>
+</div>
+
+<div class="author-section">
+  <div class="author-card">
+    <div class="author-avatar">📚</div>
+    <div>
+      <div class="author-badge">作者介紹</div>
+      <div class="author-name">韓千山</div>
+      <div class="author-bio">財金教育工作者與大學教師，長期關注青少年金融素養、投資教育、創新學習與AI時代的財經知識轉譯。致力於把艱深的金融概念，轉化為學生聽得懂、讀得下去、用得上的故事與教材，幫助年輕人建立理財判斷力、風險意識與面對未來的選擇能力。</div>
+    </div>
+  </div>
+</div>
+
+<div class="book-intro">
+  <div class="intro-card">
+    <div class="intro-label">📖 本書介紹</div>
+    <div class="intro-title">《錢包失蹤事件：高中生的第一堂金融偵探課》</div>
+    <div class="intro-text">結合校園故事、理財知識與金融思辨的青少年金融成長小說。故事從阿哲發現自己的零用錢「不知不覺消失」開始，帶領讀者進入一場有趣又真實的金融偵探任務。全書透過十二個情境故事，依序帶出記帳、預算、資產配置、股票、ETF、財報與金融職涯探索。</div>
+  </div>
+</div>
+
+<div class="chars-strip">
+  <div class="chars-title">👥 五位主角</div>
+  <div class="chars-row">
+    <div class="char-card">
+      <span class="char-emoji">🕵️</span>
+      <div class="char-name">阿哲</div>
+      <div class="char-trait">花錢無感型</div>
+    </div>
+    <div class="char-card">
+      <span class="char-emoji">💰</span>
+      <div class="char-name">小羽</div>
+      <div class="char-trait">超級保守型</div>
+    </div>
+    <div class="char-card">
+      <span class="char-emoji">🚀</span>
+      <div class="char-name">阿豪</div>
+      <div class="char-trait">飆股追求型</div>
+    </div>
+    <div class="char-card">
+      <span class="char-emoji">🤖</span>
+      <div class="char-name">宇恩</div>
+      <div class="char-trait">科技未來型</div>
+    </div>
+    <div class="char-card">
+      <span class="char-emoji">🎯</span>
+      <div class="char-name">小晴</div>
+      <div class="char-trait">目標導向型</div>
+    </div>
+  </div>
+</div>
+
+<div class="chapters-section">
+  <div class="section-header">📚 十二章精選</div>
+  <div class="chapters-grid">
+
+    <a href="chapter01.html" class="chapter-card">
+      <div class="chapter-num" style="background:#DBEAFE;color:#1D4ED8;">1</div>
+      <div class="chapter-info">
+        <div class="chapter-tag" style="color:#1D4ED8;">💼 生活理財</div>
+        <div class="chapter-name">錢包失蹤事件</div>
+        <div class="chapter-sub">追查錢的去向，建立記帳與三帳戶</div>
+      </div>
+    </a>
+
+    <a href="chapter02.html" class="chapter-card">
+      <div class="chapter-num" style="background:#FEE2E2;color:#B91C1C;">2</div>
+      <div class="chapter-info">
+        <div class="chapter-tag" style="color:#B91C1C;">🔒 金融安全</div>
+        <div class="chapter-name">那封幾乎是真的簡訊</div>
+        <div class="chapter-sub">數位帳戶安全、行動支付與防詐</div>
+      </div>
+    </a>
+
+    <a href="chapter03.html" class="chapter-card">
+      <div class="chapter-num" style="background:#FEF3C7;color:#92400E;">3</div>
+      <div class="chapter-info">
+        <div class="chapter-tag" style="color:#92400E;">💡 資產配置</div>
+        <div class="chapter-name">10,000元紅包大作戰</div>
+        <div class="chapter-sub">認識各種資產，學習配置邏輯</div>
+      </div>
+    </a>
+
+    <a href="chapter04.html" class="chapter-card">
+      <div class="chapter-num" style="background:#ECFDF5;color:#065F46;">4</div>
+      <div class="chapter-info">
+        <div class="chapter-tag" style="color:#065F46;">📈 股票入門</div>
+        <div class="chapter-name">飆股英雄的一天</div>
+        <div class="chapter-sub">股票是什麼？股利與資本利得</div>
+      </div>
+    </a>
+
+    <a href="chapter05.html" class="chapter-card">
+      <div class="chapter-num" style="background:#EDE9FE;color:#5B21B6;">5</div>
+      <div class="chapter-info">
+        <div class="chapter-tag" style="color:#5B21B6;">📰 新聞判讀</div>
+        <div class="chapter-name">新聞說利多，股價卻下跌</div>
+        <div class="chapter-sub">市場看的不是標題，而是預期</div>
+      </div>
+    </a>
+
+    <a href="chapter06.html" class="chapter-card">
+      <div class="chapter-num" style="background:#CCFBF1;color:#0F766E;">6</div>
+      <div class="chapter-info">
+        <div class="chapter-tag" style="color:#0F766E;">📉 技術分析</div>
+        <div class="chapter-name">突破均線的誘惑</div>
+        <div class="chapter-sub">技術分析是線索，不是保證</div>
+      </div>
+    </a>
+
+    <a href="chapter07.html" class="chapter-card">
+      <div class="chapter-num" style="background:#FEE2E2;color:#991B1B;">7</div>
+      <div class="chapter-info">
+        <div class="chapter-tag" style="color:#991B1B;">🏥 財務報表</div>
+        <div class="chapter-name">公司的健康檢查報告</div>
+        <div class="chapter-sub">損益表、資產負債表、現金流量表</div>
+      </div>
+    </a>
+
+    <a href="chapter08.html" class="chapter-card">
+      <div class="chapter-num" style="background:#DBEAFE;color:#1E40AF;">8</div>
+      <div class="chapter-info">
+        <div class="chapter-tag" style="color:#1E40AF;">💎 估值分析</div>
+        <div class="chapter-name">好公司，也可能買太貴</div>
+        <div class="chapter-sub">EPS、本益比、ROE與估值陷阱</div>
+      </div>
+    </a>
+
+    <a href="chapter09.html" class="chapter-card">
+      <div class="chapter-num" style="background:#FEF3C7;color:#78350F;">9</div>
+      <div class="chapter-info">
+        <div class="chapter-tag" style="color:#78350F;">🍱 ETF入門</div>
+        <div class="chapter-name">高股息便當盒</div>
+        <div class="chapter-sub">ETF種類、配息≠報酬、產業集中</div>
+      </div>
+    </a>
+
+    <a href="chapter10.html" class="chapter-card">
+      <div class="chapter-num" style="background:#FEE2E2;color:#9F1239;">10</div>
+      <div class="chapter-info">
+        <div class="chapter-tag" style="color:#9F1239;">⚠️ 虛擬貨幣</div>
+        <div class="chapter-name">保證獲利的黑洞</div>
+        <div class="chapter-sub">AI量化、假平台與養套殺手法</div>
+      </div>
+    </a>
+
+    <a href="chapter11.html" class="chapter-card">
+      <div class="chapter-num" style="background:#ECFDF5;color:#064E3B;">11</div>
+      <div class="chapter-info">
+        <div class="chapter-tag" style="color:#064E3B;">🏦 金融職涯</div>
+        <div class="chapter-name">金融業不是只有賣商品</div>
+        <div class="chapter-sub">銀行、證券、投信、風控與科技</div>
+      </div>
+    </a>
+
+    <a href="chapter12.html" class="chapter-card">
+      <div class="chapter-num" style="background:#EDE9FE;color:#4C1D95;">12</div>
+      <div class="chapter-info">
+        <div class="chapter-tag" style="color:#4C1D95;">🗺️ 財務地圖</div>
+        <div class="chapter-name">我們的第一份財務地圖</div>
+        <div class="chapter-sub">從錢包失蹤，到讓錢開始有方向</div>
+      </div>
+    </a>
+
+  </div>
+</div>
+
+<footer>
+  《錢包失蹤事件》© 韓千山 ｜ 高中生金融偵探課
+</footer>
+
+</body>
+</html>

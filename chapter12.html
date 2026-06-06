@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第12章｜我們的第一份財務地圖</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--p:#4C1D95;--p2:#7C3AED;--pl:#EDE9FE;--text:#1E293B;--muted:#64748B;--bg:#F8FAFC;--border:#E2E8F0;--r:16px;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Nunito','Noto Sans TC',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;}
+.nav{background:white;border-bottom:2px solid var(--border);padding:14px 24px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;}
+.nav-logo{font-size:16px;font-weight:800;color:#2563EB;text-decoration:none;}
+.nav-back{font-size:14px;color:var(--muted);text-decoration:none;background:#F8FAFC;border:1.5px solid var(--border);border-radius:8px;padding:6px 14px;font-weight:600;}
+.nav-back:hover{background:var(--pl);color:var(--p);}
+.hero{background:linear-gradient(135deg,var(--p),var(--p2));padding:48px 24px 56px;text-align:center;}
+.badge{display:inline-block;background:rgba(255,255,255,0.2);color:white;border:1.5px solid rgba(255,255,255,0.4);border-radius:999px;padding:6px 18px;font-size:13px;font-weight:700;margin-bottom:16px;}
+.hero-ch{font-size:14px;color:rgba(255,255,255,0.7);font-weight:700;margin-bottom:8px;letter-spacing:2px;}
+.hero-title{font-size:clamp(22px,5vw,38px);font-weight:900;color:white;line-height:1.2;margin-bottom:10px;}
+.hero-sub{font-size:16px;color:rgba(255,255,255,0.85);font-weight:600;}
+.content{max-width:760px;margin:0 auto;padding:32px 20px 60px;}
+.card{background:white;border-radius:var(--r);border:1.5px solid var(--border);padding:26px 28px;margin-bottom:20px;}
+.sec-title{font-size:18px;font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+.story{font-size:15px;line-height:1.9;color:#374151;}
+.story p{margin-bottom:12px;}
+.hl{background:var(--pl);border-left:4px solid var(--p);border-radius:0 8px 8px 0;padding:14px 18px;margin:14px 0;font-weight:700;font-size:14px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:14px 0;}
+.mc{background:var(--bg);border-radius:12px;padding:16px;text-align:center;border:1.5px solid var(--border);}
+.mc .icon{font-size:24px;margin-bottom:6px;display:block;}
+.mc .t{font-size:13px;font-weight:800;margin-bottom:4px;}
+.mc .d{font-size:12px;color:var(--muted);line-height:1.5;}
+.li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--border);align-items:flex-start;}
+.li:last-child{border-bottom:none;}
+.ln{width:26px;height:26px;border-radius:50%;background:var(--p);color:white;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;flex-shrink:0;}
+.lt{font-size:14px;line-height:1.7;}
+.lb{font-weight:800;}
+.task{background:var(--pl);border-radius:var(--r);border:2px dashed var(--p);padding:22px 24px;margin:20px 0;}
+.tt{font-size:16px;font-weight:800;color:var(--p);margin-bottom:10px;}
+.think-list{list-style:none;padding:0;}
+.think-list li{padding:9px 0 9px 28px;position:relative;font-size:14px;border-bottom:1px solid var(--border);}
+.think-list li:last-child{border-bottom:none;}
+.think-list li::before{content:'💭';position:absolute;left:0;}
+.next{background:var(--pl);border-radius:var(--r);border:1.5px solid var(--p);padding:20px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;margin:20px 0;}
+.nb{background:var(--p);color:white;border-radius:10px;padding:11px 20px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;}
+</style>
+</head>
+<body>
+<nav class="nav"><a href="index.html" class="nav-logo">🔍 金融偵探課</a><a href="index.html" class="nav-back">← 回目錄</a></nav>
+<div class="hero">
+  <div class="badge">🗺️ 財務地圖</div>
+  <div class="hero-ch">第12章</div>
+  <h1 class="hero-title">我們的第一份財務地圖</h1>
+  <p class="hero-sub">從錢包失蹤，到讓錢開始有方向</p>
+</div>
+<div class="content">
+<div class="card"><div class="sec-title">📖 最後一堂課</div><div class="story"><p>白板上沒有新的公式，投影幕上也沒有新的股票圖。林老師只在白板中央寫下一句話：「如果明天你拿到人生第一份薪水，你會讓它消失，還是讓它開始有方向？」</p><p>阿哲想起第一章那個自己——錢包只剩一百元，以為錢不知道被誰偷走。現在他知道：錢不會憑空消失，它只會流向沒有看見、沒有管理、沒有追問的地方。</p></div></div><div class="card" style="border:2px solid #7C3AED;"><div class="sec-title" style="color:#4C1D95;">🗺️ 財務地圖五層架構</div><div style="display:flex;flex-direction:column;gap:10px;margin:10px 0;"><div style="background:#EDE9FE;border-radius:10px;padding:14px 16px;border-left:4px solid #7C3AED;"><div style="font-size:14px;font-weight:800;color:#4C1D95;">第一層：生活安全層</div><div style="font-size:13px;color:#5B21B6;margin-top:4px;">收支管理、記帳、預算、預備金、數位帳戶安全</div></div><div style="background:#DBEAFE;border-radius:10px;padding:14px 16px;border-left:4px solid #3B82F6;"><div style="font-size:14px;font-weight:800;color:#1E40AF;">第二層：目標管理層</div><div style="font-size:13px;color:#1D4ED8;margin-top:4px;">短期、中期、長期資金用時間盒子分開管理</div></div><div style="background:#D1FAE5;border-radius:10px;padding:14px 16px;border-left:4px solid #059669;"><div style="font-size:14px;font-weight:800;color:#065F46;">第三層：投資學習層</div><div style="font-size:13px;color:#047857;margin-top:4px;">ETF、股票、財報、估值——按步驟學習</div></div><div style="background:#FEE2E2;border-radius:10px;padding:14px 16px;border-left:4px solid #DC2626;"><div style="font-size:14px;font-weight:800;color:#991B1B;">第四層：風險防護層</div><div style="font-size:13px;color:#B91C1C;margin-top:4px;">保險、金融安全、防詐、平台查證</div></div><div style="background:#FEF3C7;border-radius:10px;padding:14px 16px;border-left:4px solid #F59E0B;"><div style="font-size:14px;font-weight:800;color:#78350F;">第五層：職涯與未來層</div><div style="font-size:13px;color:#92400E;margin-top:4px;">認識金融業、探索職涯可能性</div></div></div></div><div class="card"><div class="sec-title">📝 五個金融判斷步驟</div><div class="grid"><div class="mc" style="background:#EDE9FE;"><span class="icon">👁️</span><div class="t">看見</div><div class="d">金錢和資訊怎麼流動</div></div><div class="mc" style="background:#EDE9FE;"><span class="icon">⚖️</span><div class="t">分配</div><div class="d">把錢放在合適的位置</div></div><div class="mc" style="background:#EDE9FE;"><span class="icon">🔍</span><div class="t">查證</div><div class="d">遇到商品、新聞、群組</div></div><div class="mc" style="background:#EDE9FE;"><span class="icon">💪</span><div class="t">承擔</div><div class="d">知道自己承擔什麼</div></div><div class="mc" style="background:#EDE9FE;"><span class="icon">🔄</span><div class="t">修正</div><div class="d">犯錯後願意修正</div></div></div></div><div class="card"><div class="sec-title">📝 這一章你學到了什麼</div><div class="li"><div class="ln">1</div><div class="lt"><span class="lb">財務地圖是判斷的順序，不是投資的清單。</span>先看見、再分配、遇決定時查證、做選擇後承擔、犯錯後修正。</div></div><div class="li"><div class="ln">2</div><div class="lt"><span class="lb">地圖有五層，每一層都有任務。</span>從日常生活到職涯探索，層層建立完整的金融能力。</div></div><div class="li"><div class="ln">3</div><div class="lt"><span class="lb">資訊也要管理，不只是金錢。</span>錯誤的資訊，會讓錢流向錯誤的地方。</div></div><div class="li"><div class="ln">4</div><div class="lt"><span class="lb">知道自己的弱點，是財務能力的一部分。</span>知道弱點不是認輸，而是知道哪裡最需要慢下來查清楚。</div></div></div><div class="task"><div class="tt">📋 任務卡：我的第一張財務地圖</div><div style="font-size:14px;line-height:2;color:#4C1D95;">收入來源：□零用錢 □紅包 □打工<br>三帳戶分配：生活費＿＿% 儲蓄＿＿% 預備金＿＿%<br>我的三個月內目標：＿＿　一年內目標：＿＿<br>我想先學習的資產：□ETF □股票 □其他<br>我最大的金融弱點是：＿＿＿<br>如果拿到第一份薪水，我會：＿＿＿</div></div><div class="card"><div class="sec-title">💭 思考題</div><ul class="think-list"><li>為什麼本書從錢包失蹤開始，而不是從股票投資開始？</li><li>你認為自己的金錢弱點比較像哪個角色？</li><li>生活費、預備金、短期目標和長期投資，為什麼不能混在一起？</li><li>如果你收到第一份薪水，你會如何分配？</li><li>你希望自己的第一張財務地圖，一年後出現什麼改變？</li></ul></div><div style="background:linear-gradient(135deg,#4C1D95,#7C3AED);border-radius:var(--r);padding:28px;text-align:center;margin:20px 0;"><div style="font-size:24px;margin-bottom:12px;">🎉</div><div style="font-size:18px;font-weight:900;color:white;margin-bottom:10px;">恭喜完成所有章節！</div><div style="font-size:14px;color:rgba(255,255,255,0.85);line-height:1.7;margin-bottom:16px;">金融理財不是讓人快速變有錢的祕密，而是一種生活能力：看見金錢流向、辨識風險、安排目標，並為自己的選擇負責。</div><a href="index.html" style="background:white;color:#4C1D95;border-radius:10px;padding:12px 24px;font-size:15px;font-weight:800;text-decoration:none;display:inline-block;">← 回到目錄</a></div>
+
+</div>
+</body>
+</html>

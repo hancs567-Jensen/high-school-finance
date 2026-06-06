@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第05章｜新聞說利多，股價卻下跌</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--p:#5B21B6;--p2:#7C3AED;--pl:#EDE9FE;--text:#1E293B;--muted:#64748B;--bg:#F8FAFC;--border:#E2E8F0;--r:16px;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Nunito','Noto Sans TC',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;}
+.nav{background:white;border-bottom:2px solid var(--border);padding:14px 24px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;}
+.nav-logo{font-size:16px;font-weight:800;color:#2563EB;text-decoration:none;}
+.nav-back{font-size:14px;color:var(--muted);text-decoration:none;background:#F8FAFC;border:1.5px solid var(--border);border-radius:8px;padding:6px 14px;font-weight:600;}
+.nav-back:hover{background:var(--pl);color:var(--p);}
+.hero{background:linear-gradient(135deg,var(--p),var(--p2));padding:48px 24px 56px;text-align:center;}
+.badge{display:inline-block;background:rgba(255,255,255,0.2);color:white;border:1.5px solid rgba(255,255,255,0.4);border-radius:999px;padding:6px 18px;font-size:13px;font-weight:700;margin-bottom:16px;}
+.hero-ch{font-size:14px;color:rgba(255,255,255,0.7);font-weight:700;margin-bottom:8px;letter-spacing:2px;}
+.hero-title{font-size:clamp(22px,5vw,38px);font-weight:900;color:white;line-height:1.2;margin-bottom:10px;}
+.hero-sub{font-size:16px;color:rgba(255,255,255,0.85);font-weight:600;}
+.content{max-width:760px;margin:0 auto;padding:32px 20px 60px;}
+.card{background:white;border-radius:var(--r);border:1.5px solid var(--border);padding:26px 28px;margin-bottom:20px;}
+.sec-title{font-size:18px;font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+.story{font-size:15px;line-height:1.9;color:#374151;}
+.story p{margin-bottom:12px;}
+.hl{background:var(--pl);border-left:4px solid var(--p);border-radius:0 8px 8px 0;padding:14px 18px;margin:14px 0;font-weight:700;font-size:14px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:14px 0;}
+.mc{background:var(--bg);border-radius:12px;padding:16px;text-align:center;border:1.5px solid var(--border);}
+.mc .icon{font-size:24px;margin-bottom:6px;display:block;}
+.mc .t{font-size:13px;font-weight:800;margin-bottom:4px;}
+.mc .d{font-size:12px;color:var(--muted);line-height:1.5;}
+.li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--border);align-items:flex-start;}
+.li:last-child{border-bottom:none;}
+.ln{width:26px;height:26px;border-radius:50%;background:var(--p);color:white;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;flex-shrink:0;}
+.lt{font-size:14px;line-height:1.7;}
+.lb{font-weight:800;}
+.task{background:var(--pl);border-radius:var(--r);border:2px dashed var(--p);padding:22px 24px;margin:20px 0;}
+.tt{font-size:16px;font-weight:800;color:var(--p);margin-bottom:10px;}
+.think-list{list-style:none;padding:0;}
+.think-list li{padding:9px 0 9px 28px;position:relative;font-size:14px;border-bottom:1px solid var(--border);}
+.think-list li:last-child{border-bottom:none;}
+.think-list li::before{content:'💭';position:absolute;left:0;}
+.next{background:var(--pl);border-radius:var(--r);border:1.5px solid var(--p);padding:20px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;margin:20px 0;}
+.nb{background:var(--p);color:white;border-radius:10px;padding:11px 20px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;}
+</style>
+</head>
+<body>
+<nav class="nav"><a href="index.html" class="nav-logo">🔍 金融偵探課</a><a href="index.html" class="nav-back">← 回目錄</a></nav>
+<div class="hero">
+  <div class="badge">📰 新聞判讀</div>
+  <div class="hero-ch">第05章</div>
+  <h1 class="hero-title">新聞說利多，股價卻下跌</h1>
+  <p class="hero-sub">市場看的不是標題，而是預期</p>
+</div>
+<div class="content">
+<div class="card"><div class="sec-title">📖 阿豪的困惑</div><div class="story"><p>阿豪的股票在星期二早上衝到最高點。班群沸騰，所有人都在等公司公布好消息——「大利多確認，明天繼續開高！」</p><p>新聞出來了：「某科技公司營收創新高，新產品需求強勁，展望審慎樂觀。」可是隔天，股價開盤先小漲，然後賣壓出現，快速翻黑。阿豪不能理解：新聞明明是好消息，股價為什麼會跌？</p></div><div class="hl" style="background:#EDE9FE;border-color:#7C3AED;color:#4C1D95;">💡 好消息，不一定夠好。股價反映的不只是消息，也反映投資人原本的期待。</div></div><div class="card" style="border:1.5px solid #7C3AED;"><div class="sec-title" style="color:#7C3AED;">📊 新聞三層分析</div><div class="grid"><div class="mc" style="background:#EDE9FE;"><span class="icon">📋</span><div class="t">新聞說了什麼？</div><div class="d">表面資訊，標題的主要訊息</div></div><div class="mc" style="background:#EDE9FE;"><span class="icon">🤔</span><div class="t">市場原本期待什麼？</div><div class="d">股價可能已提前反映期待</div></div><div class="mc" style="background:#EDE9FE;"><span class="icon">💸</span><div class="t">股價之前反映了什麼？</div><div class="d">消息出來後是驚喜還是失望</div></div></div><div class="hl" style="background:#EDE9FE;border-color:#7C3AED;color:#4C1D95;">⚠️ 注意：「展望審慎樂觀」≠「強勁成長」；「營收創新高」≠「淨利也創新高」</div></div><div class="card"><div class="sec-title">📝 這一章你學到了什麼</div><div class="li"><div class="ln">1</div><div class="lt"><span class="lb">好消息不一定夠好。</span>市場已提前漲過，消息出來反而是賣出時機。</div></div><div class="li"><div class="ln">2</div><div class="lt"><span class="lb">營收成長≠獲利一定成長。</span>成本上升、毛利率下降，都可能讓淨利落後。</div></div><div class="li"><div class="ln">3</div><div class="lt"><span class="lb">標題只是開始，內文才是線索。</span>真正重要的資訊，常藏在比標題更小的地方。</div></div><div class="li"><div class="ln">4</div><div class="lt"><span class="lb">氣氛不是投資理由。</span>群組推薦、大家看好——這些在下跌時像泡沫，捏一下就破了。</div></div></div><div class="task"><div class="tt">📋 任務卡：財經新聞偵探表</div><div style="font-size:14px;line-height:2;color:#4C1D95;">新聞標題：＿＿＿＿＿＿<br>表面是利多、利空或中性：＿＿＿<br>影響收入、成本、獲利還是競爭力：＿＿＿<br>市場是否可能已提前反映：□是 □否 □不確定<br>內文有沒有被標題淡化的風險：＿＿＿</div></div><div class="card"><div class="sec-title">💭 思考題</div><ul class="think-list"><li>好消息為什麼不一定讓股價上漲？</li><li>「好消息不夠好」是什麼意思？</li><li>市場預期如何影響股價？</li><li>如果你買的股票遇到利多不漲反跌，你會怎麼處理？</li></ul></div>
+<div class="next"><div><div style="font-size:11px;font-weight:700;letter-spacing:1px;color:var(--p);margin-bottom:4px;">下一章 →</div><div style="font-size:17px;font-weight:800;">突破均線的誘惑</div></div><a href="chapter06.html" class="nb">繼續 →</a></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第一章｜錢包失蹤事件</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#2563EB;--primary-light:#DBEAFE;--accent:#F59E0B;--accent-light:#FEF3C7;--success:#10B981;--success-light:#D1FAE5;--text:#1E293B;--text-muted:#64748B;--bg:#F0F7FF;--border:#E2E8F0;--radius:16px;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Nunito','Noto Sans TC',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;}
+.nav{background:white;border-bottom:2px solid var(--border);padding:14px 24px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;}
+.nav-logo{font-size:16px;font-weight:800;color:var(--primary);text-decoration:none;}
+.nav-back{font-size:14px;color:var(--text-muted);text-decoration:none;background:var(--bg);border:1.5px solid var(--border);border-radius:8px;padding:6px 14px;font-weight:600;}
+.nav-back:hover{background:var(--primary-light);color:var(--primary);}
+.hero{background:linear-gradient(135deg,#1E40AF,#3B82F6);padding:48px 24px 56px;text-align:center;}
+.badge{display:inline-block;background:rgba(255,255,255,0.2);color:white;border:1.5px solid rgba(255,255,255,0.35);border-radius:999px;padding:6px 18px;font-size:13px;font-weight:700;margin-bottom:16px;}
+.hero-ch{font-size:14px;color:rgba(255,255,255,0.7);font-weight:700;margin-bottom:8px;letter-spacing:2px;text-transform:uppercase;}
+.hero-title{font-size:clamp(28px,5vw,44px);font-weight:900;color:white;line-height:1.2;margin-bottom:10px;}
+.hero-sub{font-size:17px;color:rgba(255,255,255,0.8);font-weight:600;}
+.content{max-width:760px;margin:0 auto;padding:32px 20px 60px;}
+.card{background:white;border-radius:var(--radius);border:1.5px solid var(--border);padding:28px 30px;margin-bottom:22px;}
+.card-accent-blue::before{content:'';display:block;height:4px;background:linear-gradient(90deg,#2563EB,#06B6D4);border-radius:4px 4px 0 0;margin:-28px -30px 20px;}
+.card-accent-amber::before{content:'';display:block;height:4px;background:linear-gradient(90deg,#F59E0B,#EF4444);border-radius:4px 4px 0 0;margin:-28px -30px 20px;}
+.card-accent-green::before{content:'';display:block;height:4px;background:linear-gradient(90deg,#10B981,#3B82F6);border-radius:4px 4px 0 0;margin:-28px -30px 20px;}
+.card-accent-purple::before{content:'';display:block;height:4px;background:linear-gradient(90deg,#7C3AED,#EC4899);border-radius:4px 4px 0 0;margin:-28px -30px 20px;}
+.sec-title{font-size:19px;font-weight:800;margin-bottom:16px;display:flex;align-items:center;gap:8px;}
+.story{font-size:15px;line-height:1.9;color:#374151;}
+.story p{margin-bottom:14px;}
+.highlight{background:var(--primary-light);border-left:4px solid var(--primary);border-radius:0 8px 8px 0;padding:14px 18px;margin:16px 0;font-weight:700;font-size:15px;color:#1E40AF;}
+.concept-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:16px 0;}
+.concept{background:var(--bg);border-radius:12px;padding:18px 16px;text-align:center;border:1.5px solid var(--border);}
+.concept-icon{font-size:30px;margin-bottom:8px;display:block;}
+.concept-title{font-size:14px;font-weight:800;margin-bottom:4px;}
+.concept-desc{font-size:12px;color:var(--text-muted);line-height:1.5;}
+.formula-box{background:linear-gradient(135deg,#EDE9FE,#DBEAFE);border-radius:12px;padding:20px 24px;margin:16px 0;text-align:center;border:1.5px solid #C4B5FD;}
+.formula{font-size:18px;font-weight:900;color:#4C1D95;margin-bottom:6px;}
+.formula-note{font-size:13px;color:#5B21B6;}
+.learn-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--border);align-items:flex-start;}
+.learn-item:last-child{border-bottom:none;}
+.learn-num{width:26px;height:26px;border-radius:50%;background:var(--primary);color:white;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;flex-shrink:0;}
+.learn-text{font-size:14px;line-height:1.7;}
+.learn-bold{font-weight:800;}
+.task-card{background:linear-gradient(135deg,#FEF3C7,#FDE68A);border-radius:var(--radius);border:2px dashed #F59E0B;padding:26px 28px;margin:22px 0;}
+.task-title{font-size:18px;font-weight:800;color:#78350F;margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+.task-table{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0;}
+.task-table th{background:#F59E0B;color:white;padding:10px 12px;text-align:left;font-weight:700;}
+.task-table td{padding:10px 12px;border-bottom:1px solid #FDE68A;background:rgba(255,255,255,0.6);}
+.think-card{background:linear-gradient(135deg,#EDE9FE,#F3E8FF);border-radius:var(--radius);border:1.5px solid #C4B5FD;padding:26px 28px;margin:22px 0;}
+.think-title{font-size:18px;font-weight:800;color:#4C1D95;margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+.think-list{list-style:none;padding:0;}
+.think-list li{padding:9px 0 9px 28px;position:relative;font-size:14px;border-bottom:1px solid #DDD6FE;color:#374151;}
+.think-list li:last-child{border-bottom:none;}
+.think-list li::before{content:'💭';position:absolute;left:0;font-size:14px;}
+.next-card{background:linear-gradient(135deg,#ECFDF5,#D1FAE5);border-radius:var(--radius);border:1.5px solid #6EE7B7;padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:16px;margin:22px 0;}
+.next-info .label{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#065F46;margin-bottom:4px;}
+.next-info .title{font-size:17px;font-weight:800;color:#064E3B;}
+.next-btn{display:inline-flex;align-items:center;gap:6px;background:#10B981;color:white;border-radius:10px;padding:11px 20px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;}
+.next-btn:hover{background:#059669;}
+.rule-box{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0;}
+.rule{background:linear-gradient(135deg,#FEE2E2,#FECACA);border-radius:12px;padding:16px;text-align:center;border:1.5px solid #FCA5A5;}
+.rule-icon{font-size:26px;margin-bottom:6px;display:block;}
+.rule-text{font-size:14px;font-weight:800;color:#991B1B;}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <a href="index.html" class="nav-logo">🔍 金融偵探課</a>
+  <a href="index.html" class="nav-back">← 回目錄</a>
+</nav>
+
+<div class="hero">
+  <div class="badge">💼 生活理財</div>
+  <div class="hero-ch">第一章</div>
+  <h1 class="hero-title">錢包失蹤事件</h1>
+  <p class="hero-sub">生活理財的第一步：追查錢的去向</p>
+</div>
+
+<div class="content">
+
+  <div class="card card-accent-blue">
+    <div class="sec-title">📖 故事開始</div>
+    <div class="story">
+      <p>阿哲第一次覺得，錢包是個慣犯。星期五下午，南山高中側門外，他把手伸進書包掏出錢包——一張一百元，兩枚十元，還有五天才發零用錢。</p>
+      <p>旁邊的阿豪靠過來，把手機推到他面前——截圖上是某股票三天漲了九個百分點。「你辛苦記帳一個月，能存多少？」</p>
+      <p>阿哲夾在中間，不知道站哪邊。直覺告訴他小羽說得對，但阿豪的九個百分點確實就在眼前。</p>
+      <p>回到家，他第一次認真打開手機備忘錄，開始回想這一週花了哪些錢。越寫越安靜——每一筆單獨看都不大，合在一起卻是一條清楚的金錢路線。他第一次明白：不是被某一隻大怪獸吃掉，而是被一群小螞蟻一點一點搬走。</p>
+    </div>
+    <div class="highlight">💡 林老師說：金融判斷的基本能力，是習慣查證。看到高報酬要查，看到投資群組要查，連自己的錢包為什麼變薄，也要像破案一樣找出線索。</div>
+  </div>
+
+  <div class="card card-accent-amber">
+    <div class="sec-title">🔑 四個基本問題</div>
+    <div class="concept-grid">
+      <div class="concept">
+        <span class="concept-icon">💸</span>
+        <div class="concept-title">錢從哪裡來？</div>
+        <div class="concept-desc">零用錢、打工、獎金</div>
+      </div>
+      <div class="concept">
+        <span class="concept-icon">🛒</span>
+        <div class="concept-title">錢花到哪裡去？</div>
+        <div class="concept-desc">必要、想要、衝動</div>
+      </div>
+      <div class="concept">
+        <span class="concept-icon">🏦</span>
+        <div class="concept-title">哪些錢要留下？</div>
+        <div class="concept-desc">儲蓄目標、預備金</div>
+      </div>
+      <div class="concept">
+        <span class="concept-icon">🚫</span>
+        <div class="concept-title">哪些錢不能碰？</div>
+        <div class="concept-desc">帳戶安全、防詐</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card card-accent-green">
+    <div class="sec-title">💰 小羽的三帳戶法</div>
+    <div class="concept-grid">
+      <div class="concept" style="background:linear-gradient(135deg,#DBEAFE,#EDE9FE);">
+        <span class="concept-icon">🛍️</span>
+        <div class="concept-title">生活帳戶</div>
+        <div class="concept-desc">飲食、交通、日常開銷</div>
+      </div>
+      <div class="concept" style="background:linear-gradient(135deg,#D1FAE5,#A7F3D0);">
+        <span class="concept-icon">🎯</span>
+        <div class="concept-title">儲蓄帳戶</div>
+        <div class="concept-desc">筆電基金、目標存款</div>
+      </div>
+      <div class="concept" style="background:linear-gradient(135deg,#FEF3C7,#FDE68A);">
+        <span class="concept-icon">🛡️</span>
+        <div class="concept-title">預備金帳戶</div>
+        <div class="concept-desc">突發事件、緊急費用</div>
+      </div>
+    </div>
+    <div class="formula-box">
+      <div class="formula">❌ 儲蓄 ＝ 收入 − 支出（先花再存）</div>
+      <div class="formula" style="margin-top:12px;">✅ 支出 ＝ 收入 − 儲蓄目標（先存再花）</div>
+      <div class="formula-note">順序改變，結果完全不同！</div>
+    </div>
+  </div>
+
+  <div class="card" style="border:2px solid #EF4444;">
+    <div class="sec-title" style="color:#991B1B;">🚨 金融安全三守則</div>
+    <div class="rule-box">
+      <div class="rule">
+        <span class="rule-icon">🏦</span>
+        <div class="rule-text">帳戶不能借</div>
+      </div>
+      <div class="rule">
+        <span class="rule-icon">🔑</span>
+        <div class="rule-text">密碼不能給</div>
+      </div>
+      <div class="rule">
+        <span class="rule-icon">📱</span>
+        <div class="rule-text">驗證碼不能說</div>
+      </div>
+    </div>
+    <p style="font-size:14px;color:#6B7280;margin-top:8px;">這三件事比任何投資技巧都更基本——帳戶一旦出問題，其他一切都會受到影響。</p>
+  </div>
+
+  <div class="card card-accent-purple">
+    <div class="sec-title">📝 這一章你學到了什麼</div>
+    <div class="learn-item">
+      <div class="learn-num">1</div>
+      <div class="learn-text"><span class="learn-bold">記帳的目的不是折磨自己，而是看見自己的選擇。</span>把支出分成必要、想要和衝動消費，找出悄悄搬走你錢的小螞蟻。</div>
+    </div>
+    <div class="learn-item">
+      <div class="learn-num">2</div>
+      <div class="learn-text"><span class="learn-bold">先儲蓄再支出，效果差很多。</span>小羽的三帳戶方法——從一開始就決定每一筆錢的任務。</div>
+    </div>
+    <div class="learn-item">
+      <div class="learn-num">3</div>
+      <div class="learn-text"><span class="learn-bold">財務目標要有數字，才有方向。</span>「我要在二十個月內存到二萬四千元，每月存八百元」才是可以執行的計畫。</div>
+    </div>
+    <div class="learn-item">
+      <div class="learn-num">4</div>
+      <div class="learn-text"><span class="learn-bold">金融安全是理財的地基。</span>帳戶、密碼、驗證碼是你的金融身分證，一旦出問題影響深遠。</div>
+    </div>
+  </div>
+
+  <div class="task-card">
+    <div class="task-title">📋 任務卡：我的七日金錢追蹤</div>
+    <table class="task-table">
+      <tr><th>日期</th><th>支出項目</th><th>金額</th><th>必要／想要／衝動</th></tr>
+      <tr><td>第一天</td><td></td><td></td><td></td></tr>
+      <tr><td>第二天</td><td></td><td></td><td></td></tr>
+      <tr><td>第三天</td><td></td><td></td><td></td></tr>
+      <tr><td>第四天</td><td></td><td></td><td></td></tr>
+      <tr><td>第五天</td><td></td><td></td><td></td></tr>
+      <tr><td>第六天</td><td></td><td></td><td></td></tr>
+      <tr><td>第七天</td><td></td><td></td><td></td></tr>
+    </table>
+    <p style="font-size:14px;color:#92400E;margin-top:12px;font-weight:600;">完成後問自己：七天總支出是多少？最大支出類別是哪項？哪三筆最可能是衝動消費？</p>
+  </div>
+
+  <div class="think-card">
+    <div class="think-title">💭 思考題</div>
+    <ul class="think-list">
+      <li>阿哲一開始為什麼覺得自己沒有亂花錢？</li>
+      <li>小額支出為什麼容易被忽略？</li>
+      <li>小羽的三帳戶方法，最重要的精神是什麼？</li>
+      <li>預備金和儲蓄目標，有什麼不一樣？</li>
+      <li>如果有人請你借帳戶收款，為什麼不能答應？</li>
+      <li>你自己最容易失控的支出是哪一類？</li>
+      <li>你希望自己的第一個財務目標是什麼？需要多少錢、每月存多少？</li>
+    </ul>
+  </div>
+
+  <div class="next-card">
+    <div class="next-info">
+      <div class="label">下一章 →</div>
+      <div class="title">那封幾乎是真的簡訊<br><span style="font-size:14px;color:#065F46;">數位帳戶安全與防詐識別</span></div>
+    </div>
+    <a href="chapter02.html" class="next-btn">繼續 →</a>
+  </div>
+
+</div>
+</body>
+</html>

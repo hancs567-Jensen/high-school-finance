@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第08章｜好公司，也可能買太貴</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--p:#1E40AF;--p2:#3B82F6;--pl:#DBEAFE;--text:#1E293B;--muted:#64748B;--bg:#F8FAFC;--border:#E2E8F0;--r:16px;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Nunito','Noto Sans TC',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;}
+.nav{background:white;border-bottom:2px solid var(--border);padding:14px 24px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;}
+.nav-logo{font-size:16px;font-weight:800;color:#2563EB;text-decoration:none;}
+.nav-back{font-size:14px;color:var(--muted);text-decoration:none;background:#F8FAFC;border:1.5px solid var(--border);border-radius:8px;padding:6px 14px;font-weight:600;}
+.nav-back:hover{background:var(--pl);color:var(--p);}
+.hero{background:linear-gradient(135deg,var(--p),var(--p2));padding:48px 24px 56px;text-align:center;}
+.badge{display:inline-block;background:rgba(255,255,255,0.2);color:white;border:1.5px solid rgba(255,255,255,0.4);border-radius:999px;padding:6px 18px;font-size:13px;font-weight:700;margin-bottom:16px;}
+.hero-ch{font-size:14px;color:rgba(255,255,255,0.7);font-weight:700;margin-bottom:8px;letter-spacing:2px;}
+.hero-title{font-size:clamp(22px,5vw,38px);font-weight:900;color:white;line-height:1.2;margin-bottom:10px;}
+.hero-sub{font-size:16px;color:rgba(255,255,255,0.85);font-weight:600;}
+.content{max-width:760px;margin:0 auto;padding:32px 20px 60px;}
+.card{background:white;border-radius:var(--r);border:1.5px solid var(--border);padding:26px 28px;margin-bottom:20px;}
+.sec-title{font-size:18px;font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+.story{font-size:15px;line-height:1.9;color:#374151;}
+.story p{margin-bottom:12px;}
+.hl{background:var(--pl);border-left:4px solid var(--p);border-radius:0 8px 8px 0;padding:14px 18px;margin:14px 0;font-weight:700;font-size:14px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:14px 0;}
+.mc{background:var(--bg);border-radius:12px;padding:16px;text-align:center;border:1.5px solid var(--border);}
+.mc .icon{font-size:24px;margin-bottom:6px;display:block;}
+.mc .t{font-size:13px;font-weight:800;margin-bottom:4px;}
+.mc .d{font-size:12px;color:var(--muted);line-height:1.5;}
+.li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--border);align-items:flex-start;}
+.li:last-child{border-bottom:none;}
+.ln{width:26px;height:26px;border-radius:50%;background:var(--p);color:white;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;flex-shrink:0;}
+.lt{font-size:14px;line-height:1.7;}
+.lb{font-weight:800;}
+.task{background:var(--pl);border-radius:var(--r);border:2px dashed var(--p);padding:22px 24px;margin:20px 0;}
+.tt{font-size:16px;font-weight:800;color:var(--p);margin-bottom:10px;}
+.think-list{list-style:none;padding:0;}
+.think-list li{padding:9px 0 9px 28px;position:relative;font-size:14px;border-bottom:1px solid var(--border);}
+.think-list li:last-child{border-bottom:none;}
+.think-list li::before{content:'💭';position:absolute;left:0;}
+.next{background:var(--pl);border-radius:var(--r);border:1.5px solid var(--p);padding:20px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;margin:20px 0;}
+.nb{background:var(--p);color:white;border-radius:10px;padding:11px 20px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;}
+</style>
+</head>
+<body>
+<nav class="nav"><a href="index.html" class="nav-logo">🔍 金融偵探課</a><a href="index.html" class="nav-back">← 回目錄</a></nav>
+<div class="hero">
+  <div class="badge">💎 估值分析</div>
+  <div class="hero-ch">第08章</div>
+  <h1 class="hero-title">好公司，也可能買太貴</h1>
+  <p class="hero-sub">EPS、本益比、ROE與估值陷阱</p>
+</div>
+<div class="content">
+<div class="card"><div class="sec-title">📖 小羽的發現</div><div class="story"><p>小羽第一次覺得，自己可能喜歡上了財報。她認真查了幾家公司——整理到同一張表，越整理越有奇怪的安心感。數字排在格子裡，比群組訊息安靜得多，不催促她上車。</p><p>她看到一家公司幾乎符合她想像中的好公司——直到宇恩看了最後一欄，說：「可是它不便宜，本益比已經比同業高很多。」</p></div></div><div class="card" style="border:2px solid #2563EB;"><div class="sec-title" style="color:#1E40AF;">📊 三大估值指標</div><div class="grid"><div class="mc" style="background:#DBEAFE;"><span class="icon">💰</span><div class="t" style="color:#1E40AF;">EPS 每股盈餘</div><div class="d">稅後淨利 ÷ 流通股數。EPS高，代表每股獲利能力強——但不代表股票便宜。</div></div><div class="mc" style="background:#DBEAFE;"><span class="icon">📐</span><div class="t" style="color:#1E40AF;">本益比 P/E</div><div class="d">股價 ÷ EPS。市場願意用多少倍盈餘買這家公司？高可能貴也可能期待高成長。</div></div><div class="mc" style="background:#DBEAFE;"><span class="icon">⚙️</span><div class="t" style="color:#1E40AF;">ROE 股東權益報酬率</div><div class="d">稅後淨利 ÷ 股東權益。要看是否靠高負債撐起來！</div></div></div><div style="background:#FEE2E2;border-radius:10px;padding:14px;margin-top:12px;font-size:14px;color:#991B1B;font-weight:700;">⚠️ 低本益比≠便宜！可能是成長停滯，市場不再期待——這叫「價值陷阱」。</div></div><div class="card"><div class="sec-title">📝 這一章你學到了什麼</div><div class="li"><div class="ln">1</div><div class="lt"><span class="lb">EPS高，不代表股票便宜。</span>A公司EPS 10元但股價300，本益比30倍；B公司EPS 5元股價75，本益比15倍。</div></div><div class="li"><div class="ln">2</div><div class="lt"><span class="lb">本益比是估值線索，不是判決。</span>高本益比的公司，必須持續證明自己值得那個價格。</div></div><div class="li"><div class="ln">3</div><div class="lt"><span class="lb">ROE要看來源，不能只看數字。</span>靠高負債撐起來的高ROE，背後財務風險也跟著放大。</div></div><div class="li"><div class="ln">4</div><div class="lt"><span class="lb">好公司是研究的開始，不是買進的理由。</span>真正的判斷，在品質、價格、成長與風險之間找到可以負責的答案。</div></div></div><div class="task"><div class="tt">📋 任務卡：好公司估值偵探表</div><div style="font-size:14px;line-height:2;color:#1E40AF;">公司名稱：＿＿　EPS：＿＿　股價：＿＿<br>本益比：＿＿　ROE：＿＿　負債比率：＿＿<br>和同業相比本益比：□偏高 □偏低 □合理<br>市場可能期待它什麼：＿＿＿<br>我願意用現在的價格買嗎？為什麼：＿＿＿</div></div><div class="card"><div class="sec-title">💭 思考題</div><ul class="think-list"><li>為什麼EPS高不代表一定值得買？</li><li>本益比高一定代表股票太貴嗎？為什麼？</li><li>什麼是價值陷阱？</li><li>小羽這一章真正的成長是什麼？</li><li>如果你很喜歡一家公司，但它股價已經很高，你會怎麼做？</li></ul></div>
+<div class="next"><div><div style="font-size:11px;font-weight:700;letter-spacing:1px;color:var(--p);margin-bottom:4px;">下一章 →</div><div style="font-size:17px;font-weight:800;">高股息便當盒</div></div><a href="chapter09.html" class="nb">繼續 →</a></div>
+</div>
+</body>
+</html>

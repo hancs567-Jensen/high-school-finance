@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第二章｜那封幾乎是真的簡訊</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#DC2626;--primary-light:#FEE2E2;--text:#1E293B;--text-muted:#64748B;--bg:#FFF5F5;--border:#E2E8F0;--radius:16px;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Nunito','Noto Sans TC',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;}
+.nav{background:white;border-bottom:2px solid var(--border);padding:14px 24px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;}
+.nav-logo{font-size:16px;font-weight:800;color:#2563EB;text-decoration:none;}
+.nav-back{font-size:14px;color:var(--text-muted);text-decoration:none;background:#F8FAFC;border:1.5px solid var(--border);border-radius:8px;padding:6px 14px;font-weight:600;}
+.hero{background:linear-gradient(135deg,#991B1B,#DC2626,#F87171);padding:48px 24px 56px;text-align:center;}
+.badge{display:inline-block;background:rgba(255,255,255,0.2);color:white;border:1.5px solid rgba(255,255,255,0.4);border-radius:999px;padding:6px 18px;font-size:13px;font-weight:700;margin-bottom:16px;}
+.hero-ch{font-size:14px;color:rgba(255,255,255,0.7);font-weight:700;margin-bottom:8px;letter-spacing:2px;}
+.hero-title{font-size:clamp(26px,5vw,42px);font-weight:900;color:white;line-height:1.2;margin-bottom:10px;}
+.hero-sub{font-size:17px;color:rgba(255,255,255,0.8);font-weight:600;}
+.content{max-width:760px;margin:0 auto;padding:32px 20px 60px;}
+.card{background:white;border-radius:var(--radius);border:1.5px solid var(--border);padding:28px 30px;margin-bottom:22px;}
+.sec-title{font-size:19px;font-weight:800;margin-bottom:16px;display:flex;align-items:center;gap:8px;}
+.story{font-size:15px;line-height:1.9;color:#374151;}
+.story p{margin-bottom:14px;}
+.sms-box{background:#1F2937;border-radius:14px;padding:20px 22px;margin:16px 0;font-family:monospace;}
+.sms-sender{font-size:12px;color:#9CA3AF;margin-bottom:8px;}
+.sms-text{font-size:15px;color:#F3F4F6;line-height:1.7;}
+.sms-link{color:#60A5FA;text-decoration:underline;word-break:break-all;}
+.sms-warning{font-size:12px;color:#F87171;margin-top:10px;font-weight:700;}
+.trap-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:16px 0;}
+.trap-card{border-radius:12px;padding:16px;text-align:center;border:1.5px solid;}
+.trap-icon{font-size:26px;margin-bottom:6px;display:block;}
+.trap-title{font-size:13px;font-weight:800;margin-bottom:4px;}
+.trap-desc{font-size:12px;line-height:1.5;}
+.safe-steps{margin:16px 0;}
+.safe-step{display:flex;gap:12px;padding:12px 14px;border-radius:10px;margin-bottom:10px;align-items:flex-start;}
+.step-num{width:28px;height:28px;border-radius:50%;background:#DC2626;color:white;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;flex-shrink:0;}
+.step-text{font-size:14px;line-height:1.6;font-weight:600;}
+.checklist{list-style:none;padding:0;}
+.checklist li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--border);font-size:14px;align-items:center;}
+.checklist li:last-child{border-bottom:none;}
+.check-box{width:22px;height:22px;border-radius:5px;border:2px solid var(--border);flex-shrink:0;}
+.learn-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--border);align-items:flex-start;}
+.learn-item:last-child{border-bottom:none;}
+.learn-num{width:26px;height:26px;border-radius:50%;background:#DC2626;color:white;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;flex-shrink:0;}
+.learn-text{font-size:14px;line-height:1.7;}
+.learn-bold{font-weight:800;}
+.think-card{background:linear-gradient(135deg,#FEE2E2,#FECACA);border-radius:var(--radius);border:1.5px solid #FCA5A5;padding:26px 28px;margin:22px 0;}
+.think-title{font-size:18px;font-weight:800;color:#991B1B;margin-bottom:14px;}
+.think-list{list-style:none;padding:0;}
+.think-list li{padding:9px 0 9px 28px;position:relative;font-size:14px;border-bottom:1px solid #FECACA;color:#374151;}
+.think-list li:last-child{border-bottom:none;}
+.think-list li::before{content:'💭';position:absolute;left:0;}
+.next-card{background:linear-gradient(135deg,#FEF3C7,#FDE68A);border-radius:var(--radius);border:1.5px solid #F59E0B;padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:16px;}
+.next-btn{background:#F59E0B;color:white;border-radius:10px;padding:11px 20px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;}
+.next-btn:hover{background:#D97706;}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <a href="index.html" class="nav-logo">🔍 金融偵探課</a>
+  <a href="index.html" class="nav-back">← 回目錄</a>
+</nav>
+
+<div class="hero">
+  <div class="badge">🔒 金融安全</div>
+  <div class="hero-ch">第二章</div>
+  <h1 class="hero-title">那封幾乎是真的簡訊</h1>
+  <p class="hero-sub">數位帳戶、行動支付與金融安全</p>
+</div>
+
+<div class="content">
+
+  <div class="card">
+    <div class="sec-title" style="color:#DC2626;">📖 宇恩的故事</div>
+    <div class="story">
+      <p>宇恩一直有一種隱隱的自信：詐騙這種事，不會發生在他身上。他熟悉手機、熟悉App、熟悉網路語言，對科技的警覺性算高。</p>
+      <p>直到星期三晚上九點十七分，手機跳出一封簡訊——</p>
+    </div>
+
+    <div class="sms-box">
+      <div class="sms-sender">📱 【銀行通知】</div>
+      <div class="sms-text">您的數位帳戶因異常登入，部分功能將暫停。請於今日 23:59 前完成身分驗證，以免影響轉帳與支付功能。<br><br><span class="sms-link">https://bank-tw-verify.com/secure/login?id=...</span></div>
+      <div class="sms-warning">⚠️ 這是釣魚簡訊！請勿點擊！</div>
+    </div>
+
+    <div class="story">
+      <p>宇恩的手指幾乎放到密碼欄位上了……幸好他想起林老師說的三行字，才停下來。他關掉頁面，自己打開官方網站登入——帳戶完全正常，什麼都沒有發生。</p>
+    </div>
+  </div>
+
+  <div class="card" style="border:2px solid #DC2626;">
+    <div class="sec-title" style="color:#DC2626;">🎣 詐騙三大武器</div>
+    <div class="trap-grid">
+      <div class="trap-card" style="background:#FEF3C7;border-color:#F59E0B;">
+        <span class="trap-icon">😊</span>
+        <div class="trap-title" style="color:#92400E;">熟悉</div>
+        <div class="trap-desc" style="color:#78350F;">模仿你每天使用的銀行通知格式，讓你不自覺放鬆警惕</div>
+      </div>
+      <div class="trap-card" style="background:#FEE2E2;border-color:#EF4444;">
+        <span class="trap-icon">😨</span>
+        <div class="trap-title" style="color:#991B1B;">恐懼</div>
+        <div class="trap-desc" style="color:#7F1D1D;">「帳戶將被暫停」「功能失效」，讓你擔心日常生活受影響</div>
+      </div>
+      <div class="trap-card" style="background:#DBEAFE;border-color:#3B82F6;">
+        <span class="trap-icon">⏰</span>
+        <div class="trap-title" style="color:#1E40AF;">急迫</div>
+        <div class="trap-desc" style="color:#1E3A8A;">「今日23:59前」，讓你沒有時間冷靜思考和查證</div>
+      </div>
+    </div>
+    <div style="background:#FEE2E2;border-radius:10px;padding:14px 16px;margin-top:8px;font-size:14px;color:#991B1B;font-weight:700;">
+      🚨 詐騙讓你把所有安全原則，都暫時放到旁邊去——趁你還沒回過神時就得逞！
+    </div>
+  </div>
+
+  <div class="card" style="border:2px solid #10B981;">
+    <div class="sec-title" style="color:#065F46;">✅ 遇到可疑訊息，這樣做</div>
+    <div class="safe-steps">
+      <div class="safe-step" style="background:#D1FAE5;">
+        <div class="step-num" style="background:#10B981;">1</div>
+        <div class="step-text">🛑 先停下來，不要急著點連結</div>
+      </div>
+      <div class="safe-step" style="background:#D1FAE5;">
+        <div class="step-num" style="background:#10B981;">2</div>
+        <div class="step-text">🔍 自己打開官方App或瀏覽器登入，不用簡訊連結</div>
+      </div>
+      <div class="safe-step" style="background:#D1FAE5;">
+        <div class="step-num" style="background:#10B981;">3</div>
+        <div class="step-text">📞 有疑問就直接打官方客服電話查證</div>
+      </div>
+      <div class="safe-step" style="background:#D1FAE5;">
+        <div class="step-num" style="background:#10B981;">4</div>
+        <div class="step-text">📸 截圖保留，告訴家長或老師</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="sec-title">📱 數位金融安全檢查表</div>
+    <ul class="checklist">
+      <li><div class="check-box"></div>我有開啟行動支付交易通知</li>
+      <li><div class="check-box"></div>我每週至少看一次交易紀錄</li>
+      <li><div class="check-box"></div>我知道自己綁定了哪些支付工具</li>
+      <li><div class="check-box"></div>我不會從簡訊連結登入銀行帳戶</li>
+      <li><div class="check-box"></div>我不會把OTP驗證碼告訴任何人</li>
+      <li><div class="check-box"></div>我知道手機遺失時如何停用支付功能</li>
+      <li><div class="check-box"></div>我不會把帳戶、提款卡或密碼借給別人</li>
+      <li><div class="check-box"></div>看到「限時」「保證」「不用工作就賺錢」，我會先停下來</li>
+    </ul>
+  </div>
+
+  <div class="card" style="border:1.5px solid #6366F1;">
+    <div class="sec-title" style="color:#4338CA;">📝 這一章你學到了什麼</div>
+    <div class="learn-item">
+      <div class="learn-num" style="background:#6366F1;">1</div>
+      <div class="learn-text"><span class="learn-bold">數位帳戶讓你看見錢的流向。</span>查餘額、追蹤交易紀錄、把生活費和儲蓄目標分開管理。</div>
+    </div>
+    <div class="learn-item">
+      <div class="learn-num" style="background:#6366F1;">2</div>
+      <div class="learn-text"><span class="learn-bold">行動支付快，但「快」有時候是個問題。</span>付款速度越快，花錢感覺越弱，要定期看消費紀錄。</div>
+    </div>
+    <div class="learn-item">
+      <div class="learn-num" style="background:#6366F1;">3</div>
+      <div class="learn-text"><span class="learn-bold">詐騙不靠粗糙，靠熟悉、恐懼和急迫。</span>遇到可疑訊息，先慢下來自己查證。</div>
+    </div>
+    <div class="learn-item">
+      <div class="learn-num" style="background:#6366F1;">4</div>
+      <div class="learn-text"><span class="learn-bold">帳戶、密碼、驗證碼，是你的金融身分證。</span>一旦出問題，影響的不只是這一次的錢。</div>
+    </div>
+  </div>
+
+  <div class="think-card">
+    <div class="think-title">💭 思考題</div>
+    <ul class="think-list">
+      <li>宇恩一開始為什麼差點相信那封簡訊？</li>
+      <li>為什麼詐騙訊息常常製造「今天以前」的急迫感？</li>
+      <li>行動支付為什麼容易讓人花錢變無感？</li>
+      <li>OTP驗證碼為什麼不能告訴任何人，包括自稱是銀行客服的人？</li>
+      <li>阿凱差點提供帳戶資料，可能造成哪些後果？</li>
+      <li>你覺得「方便」和「安全」要怎麼取得平衡？</li>
+    </ul>
+  </div>
+
+  <div class="next-card">
+    <div>
+      <div style="font-size:11px;font-weight:700;letter-spacing:1px;color:#78350F;margin-bottom:4px;">下一章 →</div>
+      <div style="font-size:17px;font-weight:800;color:#92400E;">10,000元紅包大作戰<br><span style="font-size:14px;">認識各種資產，學習配置邏輯</span></div>
+    </div>
+    <a href="chapter03.html" class="next-btn">繼續 →</a>
+  </div>
+
+</div>
+</body>
+</html>

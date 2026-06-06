@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第06章｜突破均線的誘惑</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--p:#0F766E;--p2:#0D9488;--pl:#CCFBF1;--text:#1E293B;--muted:#64748B;--bg:#F8FAFC;--border:#E2E8F0;--r:16px;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Nunito','Noto Sans TC',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;}
+.nav{background:white;border-bottom:2px solid var(--border);padding:14px 24px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;}
+.nav-logo{font-size:16px;font-weight:800;color:#2563EB;text-decoration:none;}
+.nav-back{font-size:14px;color:var(--muted);text-decoration:none;background:#F8FAFC;border:1.5px solid var(--border);border-radius:8px;padding:6px 14px;font-weight:600;}
+.nav-back:hover{background:var(--pl);color:var(--p);}
+.hero{background:linear-gradient(135deg,var(--p),var(--p2));padding:48px 24px 56px;text-align:center;}
+.badge{display:inline-block;background:rgba(255,255,255,0.2);color:white;border:1.5px solid rgba(255,255,255,0.4);border-radius:999px;padding:6px 18px;font-size:13px;font-weight:700;margin-bottom:16px;}
+.hero-ch{font-size:14px;color:rgba(255,255,255,0.7);font-weight:700;margin-bottom:8px;letter-spacing:2px;}
+.hero-title{font-size:clamp(22px,5vw,38px);font-weight:900;color:white;line-height:1.2;margin-bottom:10px;}
+.hero-sub{font-size:16px;color:rgba(255,255,255,0.85);font-weight:600;}
+.content{max-width:760px;margin:0 auto;padding:32px 20px 60px;}
+.card{background:white;border-radius:var(--r);border:1.5px solid var(--border);padding:26px 28px;margin-bottom:20px;}
+.sec-title{font-size:18px;font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+.story{font-size:15px;line-height:1.9;color:#374151;}
+.story p{margin-bottom:12px;}
+.hl{background:var(--pl);border-left:4px solid var(--p);border-radius:0 8px 8px 0;padding:14px 18px;margin:14px 0;font-weight:700;font-size:14px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:14px 0;}
+.mc{background:var(--bg);border-radius:12px;padding:16px;text-align:center;border:1.5px solid var(--border);}
+.mc .icon{font-size:24px;margin-bottom:6px;display:block;}
+.mc .t{font-size:13px;font-weight:800;margin-bottom:4px;}
+.mc .d{font-size:12px;color:var(--muted);line-height:1.5;}
+.li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--border);align-items:flex-start;}
+.li:last-child{border-bottom:none;}
+.ln{width:26px;height:26px;border-radius:50%;background:var(--p);color:white;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;flex-shrink:0;}
+.lt{font-size:14px;line-height:1.7;}
+.lb{font-weight:800;}
+.task{background:var(--pl);border-radius:var(--r);border:2px dashed var(--p);padding:22px 24px;margin:20px 0;}
+.tt{font-size:16px;font-weight:800;color:var(--p);margin-bottom:10px;}
+.think-list{list-style:none;padding:0;}
+.think-list li{padding:9px 0 9px 28px;position:relative;font-size:14px;border-bottom:1px solid var(--border);}
+.think-list li:last-child{border-bottom:none;}
+.think-list li::before{content:'💭';position:absolute;left:0;}
+.next{background:var(--pl);border-radius:var(--r);border:1.5px solid var(--p);padding:20px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;margin:20px 0;}
+.nb{background:var(--p);color:white;border-radius:10px;padding:11px 20px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;}
+</style>
+</head>
+<body>
+<nav class="nav"><a href="index.html" class="nav-logo">🔍 金融偵探課</a><a href="index.html" class="nav-back">← 回目錄</a></nav>
+<div class="hero">
+  <div class="badge">📉 技術分析</div>
+  <div class="hero-ch">第06章</div>
+  <h1 class="hero-title">突破均線的誘惑</h1>
+  <p class="hero-sub">技術分析可以看見市場痕跡，但不能替你保證未來</p>
+</div>
+<div class="content">
+<div class="card"><div class="sec-title">📖 阿豪差點加碼</div><div class="story"><p>股票震盪不漲也不跌，讓阿豪每天焦慮。這時群組貼出一張線圖，股價重新站上二十日均線：「洗完再攻，第二波開始！」</p><p>阿豪盯著那張圖，心跳慢慢加快。新聞讓他失望過，但線圖看起來更直接……他打開模擬交易，手指停在加碼按鈕上。</p></div><div class="hl" style="background:#CCFBF1;border-color:#0D9488;color:#0F766E;">💡 均線是過去價格的平均，它留下的是痕跡，不是預言。</div></div><div class="card" style="border:1.5px solid #0D9488;"><div class="sec-title" style="color:#0D9488;">📊 均線突破的三種結果</div><div class="grid"><div class="mc" style="background:#D1FAE5;"><span class="icon">✅</span><div class="t">有效突破</div><div class="d">有成交量支持、基本面改善，趨勢較可信</div></div><div class="mc" style="background:#FEE2E2;"><span class="icon">❌</span><div class="t">假突破</div><div class="d">缺乏買盤跟進，幾天後又跌回去</div></div><div class="mc" style="background:#FEF3C7;"><span class="icon">⚠️</span><div class="t">題材突破</div><div class="d">社群熱度推升，最熱鬧也最容易套住衝動者</div></div></div><p style="font-size:14px;color:#0F766E;font-weight:700;margin-top:12px;">判斷突破時至少問三件事：成交量是否支持？新聞和產業背景合理嗎？公司基本面是否改善？</p></div><div class="card"><div class="sec-title">📝 這一章你學到了什麼</div><div class="li"><div class="ln">1</div><div class="lt"><span class="lb">均線是平均，不是預言。</span>它讓你觀察趨勢方向，但不保證未來走法。</div></div><div class="li"><div class="ln">2</div><div class="lt"><span class="lb">同樣是突破均線，結果可能完全不同。</span>有效突破、假突破、題材突破，差異在成交量和基本面。</div></div><div class="li"><div class="ln">3</div><div class="lt"><span class="lb">技術分析是線索，不是判決。</span>人容易在圖形裡只看對自己有利的那一段。</div></div><div class="li"><div class="ln">4</div><div class="lt"><span class="lb">分清楚「想買」和「該不該買」，是一種進步。</span>阿豪最終沒有加碼，不是不想賺，而是承認自己看不懂。</div></div></div><div class="task"><div class="tt">📋 任務卡：均線突破偵探表</div><div style="font-size:14px;line-height:2;color:#0F766E;">標的名稱：＿＿＿　觀察日期：＿＿＿<br>使用均線：□5日 □20日 □60日<br>成交量是否放大：□是 □否<br>突破前有重大新聞：□是 □否<br>公司基本面是否改善：□是 □否<br>我是否只是因為害怕錯過而想買：□是 □否</div></div><div class="card"><div class="sec-title">💭 思考題</div><ul class="think-list"><li>阿豪為什麼看見股票重新站上均線後，會想加碼？</li><li>均線代表什麼意思？</li><li>股價突破均線，為什麼不一定代表未來會繼續漲？</li><li>技術分析應該如何搭配新聞與財報？</li><li>阿豪這章真正的進步是什麼？</li></ul></div>
+<div class="next"><div><div style="font-size:11px;font-weight:700;letter-spacing:1px;color:var(--p);margin-bottom:4px;">下一章 →</div><div style="font-size:17px;font-weight:800;">公司的健康檢查報告</div></div><a href="chapter07.html" class="nb">繼續 →</a></div>
+</div>
+</body>
+</html>
